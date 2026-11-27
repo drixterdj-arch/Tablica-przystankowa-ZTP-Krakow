@@ -39,7 +39,7 @@
 
 Wolisz bez instalacji? Pobierz sam `Tablica przystankowa.py` – działa po dwukliku.
 
-'**W przyszłości inne systemy operacyjne.**'
+#**W przyszłości inne systemy operacyjne.**
 
 
 ## Pierwsze uruchomienie
