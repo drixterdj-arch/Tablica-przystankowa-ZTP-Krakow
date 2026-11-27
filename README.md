@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/icon.png" width="128" alt="Ikona: T w matrycy LED">
 
 # Tablica przystankowa
 
