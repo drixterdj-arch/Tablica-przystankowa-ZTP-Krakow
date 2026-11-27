@@ -37,7 +37,7 @@
 3. Jeśli SmartScreen ostrzeże o „nieznanym wydawcy” – *Więcej informacji → Uruchom mimo to*
    (program nie jest podpisany certyfikatem).
 
-Wolisz bez instalacji? Pobierz sam `Tablica przystankowa.exe` – działa po dwukliku.
+Wolisz bez instalacji? Pobierz sam `Tablica przystankowa.py` – działa po dwukliku.
 
 W przyszłości inne systemy operacyjne.
 
