@@ -39,13 +39,7 @@
 
 Wolisz bez instalacji? Pobierz sam `Tablica przystankowa.exe` – działa po dwukliku.
 
-### macOS
-Pobierz `Tablica-przystankowa-macos.zip`, rozpakuj, przeciągnij aplikację do *Programów*.
-Przy pierwszym uruchomieniu: prawy przycisk → *Otwórz* (lub
-`xattr -dr com.apple.quarantine "Tablica przystankowa.app"`).
-
-### Linux
-Pobierz `Tablica-przystankowa-linux.tar.gz`, rozpakuj i uruchom plik `Tablica przystankowa`.
+W przyszłości inne systemy operacyjne.
 
 ### Ze źródeł (Python 3.8+)
 ```
