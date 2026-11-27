@@ -39,14 +39,8 @@
 
 Wolisz bez instalacji? Pobierz sam `Tablica przystankowa.py` – działa po dwukliku.
 
-W przyszłości inne systemy operacyjne.
+'**W przyszłości inne systemy operacyjne.**'
 
-### Ze źródeł (Python 3.8+)
-```
-python tablica_przystankowa.py
-```
-Wymaga tkintera (Linux: `sudo apt install python3-tk`). Opcjonalnie `pip install pillow`
-(czcionki systemowe jako czcionka LED).
 
 ## Pierwsze uruchomienie
 Przy pierwszym starcie otworzy się kreator: wybierzesz pojazdy, przystanek, kolor diod i pełny ekran,
